@@ -1,3 +1,61 @@
+# Better.com Replica – Next.js Application
+
+This project is a **replica of [Better.com](https://better.com)**, built using **React, Next.js, Tailwind CSS, and Shadcn UI components**.  
+It replicates the design, layout, and functionality of the key pages from Better.com.  
+
+> Note: This is not a 100% replica. Due to time constraints and design differences, some parts may not be identical, but I have tried my best to stay close to the original.
+
+---
+
+##  Tech Stack
+
+- **Next.js** – Framework for server-side rendering and routing  
+- **React.js** – UI library  
+- **Tailwind CSS** – Styling framework for responsive design  
+- **Shadcn UI** – Pre-built, accessible UI components  
+
+
+---
+
+## 📌 Features
+
+1. **Replicated Pages**
+   - **Home**: [`/`](https://better.com)  
+   - **About Us**: [`/about-us`](https://better.com/about-us/)  
+   - **Start**: [`/start`](https://better.com/start)  
+   - **Mortgage Calculator**: [`/mortgage-calculator`](https://better.com/mortgage-calculator?taxes=265&zip=421005)
+
+2. **Routing**
+   - Implemented with **Next.js App Router**  
+   - Navigation between the four pages  
+
+3. **Interactive Components**
+   - Fully functional **Mortgage Calculator** with dynamic calculations  
+   - Forms and user inputs where applicable  
+
+4. **Responsive Design**
+   - Works across desktop, tablet, and mobile  
+   - Layout mostly replicates Better.com’s responsive behavior  
+
+
+## Limitations
+
+1. Not a 100% replica – Due to time constraints, some details differ from Better.com.
+
+2. Header responsiveness – On mobile, sub-menu dropdowns were simplified/removed. 
+Ideally, these would be redesigned as a slider menu with all sub-options.
+
+3. First-time start page – Attempted to redirect new users to /start when app first loads , but unfortunately it is not working solution.
+
+4. Design accuracy – Some sections aren’t pixel-perfect compared to Better.com.
+
+**These limitations exist mainly because I was already late on submission. With more time, I could have fully fixed and polished them.**
+
+
+---
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
