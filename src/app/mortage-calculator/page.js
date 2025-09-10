@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 
-export default function page() {
+export default function Page() {
   const searchParams = useSearchParams();
   const ihomePrice = searchParams.get("homeprice") || "0";
   const idownPayment = searchParams.get("downpayment") || "0";

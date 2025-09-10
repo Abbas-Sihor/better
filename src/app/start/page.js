@@ -4,7 +4,7 @@ import { CircleDollarSignIcon, LucideArrowBigUpDash, PercentCircleIcon, Phone, S
 import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
 
-export default function StartPage() {
+export default function Page() {
   const router=useRouter()
   return (
     <div className="min-h-screen bg-[#FFFEFA] flex flex-col items-center justify-between py-10 px-6">
