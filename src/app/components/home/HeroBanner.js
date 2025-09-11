@@ -6,7 +6,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 
 export default function HeroBanner() {
-  const router = useRouter
+  const router = useRouter()
   return (
     <section className="relative w-full bg-[#004F41] text-white pt-20 px-6 overflow-hidden" id="hero">
       <div className="max-w-6xl mx-auto text-center flex flex-col items-center">
@@ -22,7 +22,7 @@ export default function HeroBanner() {
           Mortgage
         </h1>
 
-        {/* Subtitle */}
+       
         <p className="mt-6 text-lg md:text-2xl text-gray-200 max-w-2xl">
           Our tech unlocks lower rates, higher chances of approval, and a
           lightning-fast process from approval to closing. Over{" "}
@@ -40,7 +40,7 @@ export default function HeroBanner() {
           </div>
         </div>
 
-        {/* Phone Mockup with Floating Cards */}
+        
         <div className="relative mt-12 flex justify-center">
           {/* Phone Image */}
           <Image

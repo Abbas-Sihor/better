@@ -1,5 +1,6 @@
 "use client"
 import { Geist, Geist_Mono } from "next/font/google";
+import { usePathname } from "next/navigation";
 import "./globals.css";
 import Header from "./components/layout/Header";
 import { useEffect, useState } from "react";
@@ -18,7 +19,8 @@ const geistMono = Geist_Mono({
 
 export default function RootLayout({ children }) {
 
-  
+  const pathname = usePathname();
+
   const [headerBg, setHeaderBg] = useState("green")
 
   useEffect(() => {
@@ -43,7 +45,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         >
-        <Header headerBg={headerBg}/>
+        {pathname !== "/start" && <Header headerBg={headerBg}/>}
         {children}
         <Footer/>
       </body>

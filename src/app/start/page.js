@@ -9,7 +9,7 @@ export default function Page() {
   return (
     <div className="min-h-screen bg-[#FFFEFA] flex flex-col items-center justify-between py-10 px-6">
       {/* Header */}
-      <header className="w-full bg-[#FFFEFA] py-6">
+      <header className="w-full bg-[#FFFEFA] py-6 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between relative">
         {/* Left: Logo */}
         <div className="flex items-center space-x-1">
@@ -52,7 +52,7 @@ export default function Page() {
       </div>
     </header>
 
-      {/* Main Content */}
+    
       <main className="flex flex-col items-center text-center mt-16 space-y-8 w-full max-w-2xl">
 
         <h1 className="text-3xl md:text-5xl font-semibold text-gray-900">
