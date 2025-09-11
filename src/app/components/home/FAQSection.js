@@ -17,7 +17,7 @@ export default function FAQSection() {
           </p>
         </div>
 
-        {/* Tab Buttons */}
+        
         <div className="flex justify-center gap-4 mb-12">
           <button className={`px-6 py-2 rounded-full border ${id===1?"border-green-700 border-2":"border-gray-300"}  text-sm font-medium hover:border-black`} onClick={()=>setId(1)}>
             Our products
@@ -43,7 +43,7 @@ export default function FAQSection() {
               </button>
             </div>
             <div className="bg-green-500 rounded-lg h-40 flex items-center justify-center">
-              {/* Placeholder for Chart */}
+              
               <div className="flex gap-2 items-end">
                 <div className="w-16 h-24 bg-green-800 text-white flex items-center justify-center rounded-lg text-sm">
                   40%
@@ -64,7 +64,7 @@ export default function FAQSection() {
             </div>
           </div>
 
-          {/* Card 2: Affordability Calculator */}
+          {/* Card 2:*/}
           <div className="bg-[#F7FCFA] rounded-xl p-6 shadow-sm hover:shadow-md transition">
             <div className="flex justify-between items-center mb-6">
               <h3 className="text-lg font-semibold text-gray-900">
@@ -80,7 +80,6 @@ export default function FAQSection() {
               afford.
             </p>
             <div className="bg-green-900 rounded-lg h-40 flex items-center justify-center">
-              {/* Placeholder for Donut Chart */}
               <div className="relative w-40 h-40 rounded-full bg-green-700 flex items-center justify-center text-white font-medium text-center">
                 Total monthly <br /> payments
                 <div className="absolute -right-6 top-6 w-20 h-20 rounded-full border-[12px] border-yellow-400 border-l-transparent border-t-transparent"></div>

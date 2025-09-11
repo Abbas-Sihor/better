@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 export default function RootLayout({ children }) {
 
   
-  const [headerBg, setHeaderBg] = useState()
+  const [headerBg, setHeaderBg] = useState("green")
 
   useEffect(() => {
     const second = document.getElementById("second");

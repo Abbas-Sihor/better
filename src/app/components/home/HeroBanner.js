@@ -3,8 +3,10 @@
 import React from "react";
 import { Clock } from "lucide-react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
 
 export default function HeroBanner() {
+  const router = useRouter
   return (
     <section className="relative w-full bg-[#004F41] text-white pt-20 px-6 overflow-hidden" id="hero">
       <div className="max-w-6xl mx-auto text-center flex flex-col items-center">
@@ -29,8 +31,8 @@ export default function HeroBanner() {
 
         {/* CTA Button */}
         <div className="mt-8">
-          <button className="px-10 py-4 bg-green-400 hover:bg-green-500 text-black font-semibold rounded-full shadow-lg transition">
-            Start my pre-approval
+          <button className="px-10 py-4 bg-green-400 hover:bg-green-500 text-black font-semibold rounded-full shadow-lg transition" onClick={()=>router.push("/start")}>
+            Start
           </button>
           <div className="flex items-center justify-center gap-2 mt-3 text-sm text-gray-300">
             <Clock className="w-4 h-4" />
