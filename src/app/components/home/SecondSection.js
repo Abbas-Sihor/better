@@ -27,7 +27,7 @@ export default function SecondSection() {
                 had such a great experience.”`}
               </p>
               <span className="block mt-2 text-xs opacity-90">
-                {button===0?"Paul":button===1?"Amenda":"Tiara"} "— Better Mortgage customer"
+                {button===0?"Paul":button===1?"Amenda":"Tiara"} — Better Mortgage customer
               </span>
             </div>
           </div>

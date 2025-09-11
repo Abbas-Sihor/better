@@ -56,7 +56,7 @@ export default function Page() {
       <main className="flex flex-col items-center text-center mt-16 space-y-8 w-full max-w-2xl">
 
         <h1 className="text-3xl md:text-5xl font-semibold text-gray-900">
-          Hi, I'm Betsy!
+          Hi, I am Betsy!
         </h1>
         <p className="text-lg md:text-2xl text-gray-800 font-medium">
           What can I help you with?
@@ -100,7 +100,7 @@ export default function Page() {
       {/* Footer Section */}
       <footer className="mt-16 bg-green-50 py-6 px-6 rounded-xl shadow-sm max-w-2xl text-center gap-3 flex flex-col">
         <p className="text-gray-700 font-medium">
-          After a few questions, you'll unlock:
+          After a few questions, you will unlock:
         </p>
         <p> <PercentCircleIcon className="inline mr-2"/> Custom mortgage rates</p>
         <p> <CircleDollarSignIcon className="inline mr-2"/>Exclusive offers for You</p>
