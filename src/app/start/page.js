@@ -46,7 +46,7 @@ export default function Page() {
             <Phone className="w-4 h-4 text-green-700" />
           </div>
           <span>
-            Need help? Call <strong>415-523-8837</strong>
+            Need help? Call <strong className="block md:inline">415-523-8837</strong>
           </span>
         </div>
       </div>

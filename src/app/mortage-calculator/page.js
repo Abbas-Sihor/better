@@ -4,26 +4,39 @@ import { useSearchParams } from "next/navigation";
 
 export default function Page() {
   const searchParams = useSearchParams();
-  const ihomePrice = searchParams.get("homeprice") || "0";
-  const idownPayment = searchParams.get("downpayment") || "0";
-  const iloanTerm = searchParams.get("loanterm") || "15";
-  const iinterestRate = searchParams.get("interestrate") || "0";
-  const ipropertyTax = searchParams.get("tax") || "0";
-  const ihi = searchParams.get("hi") || "0";
-  const ihqa = searchParams.get("hqa") || "0";
 
 
-  const [homePrice, setHomePrice] = useState(ihomePrice);
-  const [downPaymentPercent, setDownPaymentPercent] = useState(idownPayment);
-  const [loanTerm, setLoanTerm] = useState(iloanTerm);
-  const [interestRate, setInterestRate] = useState(iinterestRate);
+
+  const [homePrice, setHomePrice] = useState(0);
+  const [downPaymentPercent, setDownPaymentPercent] = useState(0);
+  const [loanTerm, setLoanTerm] = useState(15);
+  const [interestRate, setInterestRate] = useState(0);
   const [zipCode, setZipCode] = useState("1000");
-  const [propertyTax,setPropertyTax]=useState(ipropertyTax)
-  const [hI ,setHI]=useState(ihi)
-  const [HQA,setHQA]=useState(ihqa)
+  const [propertyTax,setPropertyTax]=useState(0)
+  const [hI ,setHI]=useState(0)
+  const [HQA,setHQA]=useState(0)
   const [url,setURL]=useState()
   const [monthlyPayment, setMonthlyPayment] = useState(0);
   const [copied,setCopied]=useState(false)
+
+  useEffect(() => {
+    const ihomePrice = searchParams.get("homeprice") || "0";
+    const idownPayment = searchParams.get("downpayment") || "0";
+    const iloanTerm = searchParams.get("loanterm") || "15";
+    const iinterestRate = searchParams.get("interestrate") || "0";
+    const ipropertyTax = searchParams.get("tax") || "0";
+    const ihi = searchParams.get("hi") || "0";
+    const ihqa = searchParams.get("hqa") || "0";
+
+    setHomePrice(ihomePrice);
+    setDownPaymentPercent(idownPayment);
+    setLoanTerm(iloanTerm);
+    setInterestRate(iinterestRate);
+    setPropertyTax(ipropertyTax);
+    setHI(ihi);
+    setHQA(ihqa);
+  }, [searchParams]);
+
 
   useEffect(() => {
     calculatePayment();
@@ -184,7 +197,7 @@ export default function Page() {
               <input
               onChange={(e) => setPropertyTax(Number(e.target.value))}
                 type="number"
-                defaultValue={0}
+                defaultValue={propertyTax}
                 className="ml-auto w-28 border rounded-lg px-3 py-2 text-gray-800 focus:outline-none focus:ring-2 focus:ring-violet-400"
               />
             </div>
@@ -196,7 +209,7 @@ export default function Page() {
               <input
               onChange={(e) => setHI(Number(e.target.value))}
                 type="number"
-                defaultValue={8}
+                defaultValue={hI}
                 className="ml-auto w-28 border rounded-lg px-3 py-2 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300"
               />
             </div>
@@ -208,7 +221,7 @@ export default function Page() {
               <input
               onChange={(e) => setHQA(Number(e.target.value))}
                 type="number"
-                defaultValue={0}
+                defaultValue={HQA}
                 className="ml-auto w-28 border rounded-lg px-3 py-2 text-gray-800 focus:outline-none focus:ring-2 focus:ring-yellow-300"
               />
             </div>
